@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ОМВД России по Белореченскому району</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;700&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top-strip">
+      <div class="container top-strip__inner">
+        <a
+          class="location"
+          href="#contacts"
+          data-tab-link="contacts"
+          aria-label="Белореченск"
+        >
+          <span class="icon pin" aria-hidden="true"></span>
+          <span>Белореченск</span>
+        </a>
+        <div class="top-actions">
+          <button class="accessibility" type="button" aria-pressed="false">
+            <span class="icon eye" aria-hidden="true"></span>
+            Версия для слабовидящих
+          </button>
+          <form class="search" role="search">
+            <label class="sr-only" for="search">Поиск по сайту</label>
+            <input
+              id="search"
+              name="search"
+              type="search"
+              placeholder="Поиск по сайту..."
+            />
+            <button type="submit" aria-label="Найти">
+              <span class="icon magnifier" aria-hidden="true"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-grid">
+        <div class="brand">
+          <div class="emblem" aria-hidden="true">
+            <svg viewBox="0 0 230 160" role="img">
+              <defs>
+                <linearGradient id="gold" x1="0" x2="1">
+                  <stop offset="0" stop-color="#b68020" />
+                  <stop offset=".45" stop-color="#f2d17a" />
+                  <stop offset="1" stop-color="#8b5b15" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M115 13c9 12 18 22 34 20 9-1 20-7 34-20-8 22-19 37-35 45 33 1 55 10 74 28-28 0-50 5-69 15 10 8 16 18 18 32-24-13-44-24-59-33-15 9-35 20-59 33 2-14 8-24 18-32-19-10-41-15-69-15 19-18 43-27 74-28-16-8-27-23-35-45 14 13 25 19 34 20 16 2 25-8 34-20z"
+                fill="url(#gold)"
+                stroke="#75450c"
+                stroke-width="4"
+              />
+              <circle
+                cx="115"
+                cy="80"
+                r="34"
+                fill="#b5202b"
+                stroke="#f4d37a"
+                stroke-width="8"
+              />
+              <circle
+                cx="115"
+                cy="80"
+                r="20"
+                fill="#173d67"
+                stroke="#fff"
+                stroke-width="4"
+              />
+              <path
+                d="M115 54l8 18 19 2-14 13 4 19-17-10-17 10 4-19-14-13 19-2z"
+                fill="#f6d37b"
+              />
+              <path
+                d="M115 7l8 16h17l-13 11 5 16-17-10-17 10 5-16-13-11h17z"
+                fill="#e3bd5f"
+                stroke="#75450c"
+                stroke-width="3"
+              />
+            </svg>
+          </div>
+          <div>
+            <h1>ОМВД РОССИИ<br />ПО БЕЛОРЕЧЕНСКОМУ РАЙОНУ</h1>
+            <p>СЛУЖИМ РОССИИ, СЛУЖИМ ЗАКОНУ!</p>
+          </div>
+        </div>
+        <a class="header-contact" href="tel:+78615531765">
+          <span class="icon phone" aria-hidden="true"></span>
+          <strong>8 (86155) 3-17-65</strong>
+          <span>Дежурная часть</span>
+        </a>
+        <a class="header-contact police" href="tel:102">
+          <span class="icon siren" aria-hidden="true"></span>
+          <strong>102</strong>
+          <span>Телефон полиции</span>
+        </a>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <div class="container nav-scroll" role="tablist">
+        <button
+          class="nav-item active"
+          role="tab"
+          aria-selected="true"
+          data-tab="home"
+        >
+          Главная
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="news"
+        >
+          Новости и объявления
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="leaders"
+        >
+          Руководство отдела
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="units"
+        >
+          Подразделения ОМВД
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="services"
+        >
+          Государственные услуги
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="schedule"
+        >
+          График приёма граждан
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="contacts"
+        >
+          Контакты
+        </button>
+        <button
+          class="nav-item"
+          role="tab"
+          aria-selected="false"
+          data-tab="feedback"
+        >
+          Обратная связь
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero tab-panel active" data-panel="home" tabindex="0">
+        <div class="hero-photo" aria-hidden="true">
+          <div class="building">
+            <div class="roof"></div>
+            <div class="facade">
+              <div class="windows"></div>
+              <div class="entrance">
+                <span>ОМВД РОССИИ<br />по Белореченскому району</span>
+              </div>
+            </div>
+            <div class="steps"></div>
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h2>ОМВД России<br />по Белореченскому району</h2>
+          <p>
+            Обеспечение правопорядка и общественной безопасности на территории
+            Белореченского района
+          </p>
+          <button class="red-btn" type="button" data-tab-link="units">
+            Подробнее о деятельности отдела <span>›</span>
+          </button>
+          <div class="slider-dots" aria-label="Слайды">
+            <button class="dot active" aria-label="Слайд 1"></button>
+            <button class="dot" aria-label="Слайд 2"></button>
+            <button class="dot" aria-label="Слайд 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content home-content tab-panel active"
+        data-panel="home-extra"
+      >
+        <div class="container columns">
+          <section class="news-block">
+            <h2>Новости и объявления</h2>
+            <article class="news-card">
+              <div class="news-image lights"></div>
+              <div>
+                <h3>Профилактическое мероприятие «Внимание – дети!»</h3>
+                <p>
+                  Сотрудники ОМВД России по Белореченскому району проводят
+                  профилактическое мероприятие по безопасному поведению детей на
+                  дорогах.
+                </p>
+                <time datetime="2024-05-20">▦ 20 мая 2024</time>
+              </div>
+            </article>
+            <article class="news-card">
+              <div class="news-image fraud">
+                <span>ОСТОРОЖНО,<br />МОШЕННИКИ!</span>
+              </div>
+              <div>
+                <h3>Осторожно, мошенники!</h3>
+                <p>
+                  Полиция предупреждает граждан о распространённых способах
+                  мошенничества. Не сообщайте свои персональные данные и
+                  реквизиты карт.
+                </p>
+                <time datetime="2024-05-15">▦ 15 мая 2024</time>
+              </div>
+            </article>
+            <article class="news-card">
+              <div class="news-image office"></div>
+              <div>
+                <h3>Приём граждан в праздничные дни</h3>
+                <p>
+                  Информируем о графике приёма граждан в период предстоящих
+                  праздничных дней.
+                </p>
+                <time datetime="2024-05-10">▦ 10 мая 2024</time>
+              </div>
+            </article>
+          </section>
+          <aside class="services-block">
+            <h2>Государственные услуги</h2>
+            <div class="service-list">
+              <button class="service-card" data-tab-link="services">
+                <span class="icon document"></span>Выдача справок о наличии
+                (отсутствии) судимости<span>›</span>
+              </button>
+              <button class="service-card" data-tab-link="services">
+                <span class="icon pistol"></span>Выдача разрешений на хранение и
+                ношение оружия<span>›</span>
+              </button>
+              <button class="service-card" data-tab-link="services">
+                <span class="icon car"></span>Регистрация транспортных
+                средств<span>›</span>
+              </button>
+              <button class="service-card" data-tab-link="services">
+                <span class="icon finger"></span>Добровольная дактилоскопическая
+                регистрация<span>›</span>
+              </button>
+              <button class="service-card" data-tab-link="services">
+                <span class="icon chat"></span>Прием заявлений и сообщений о
+                происшествиях<span>›</span>
+              </button>
+            </div>
+            <button class="blue-btn" type="button" data-tab-link="services">
+              Все государственные услуги
+            </button>
+          </aside>
+        </div>
+        <div class="container quick-links">
+          <button class="quick-card" data-tab-link="leaders">
+            <span class="icon people"></span><b>Руководство отдела</b
+            ><small>Информация о руководящем составе ОМВД</small>
+          </button>
+          <button class="quick-card" data-tab-link="units">
+            <span class="icon shield"></span><b>Подразделения ОМВД</b
+            ><small>Структура и контакты подразделений</small>
+          </button>
+          <button class="quick-card" data-tab-link="schedule">
+            <span class="icon calendar"></span><b>График приёма граждан</b
+            ><small>Расписание приёма граждан руководством отдела</small>
+          </button>
+          <button class="quick-card" data-tab-link="feedback">
+            <span class="icon mail"></span><b>Обратная связь</b
+            ><small>Направить обращение в ОМВД России</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="news">
+        <h2>Новости и объявления</h2>
+        <p class="lead">
+          Актуальные сообщения отдела, профилактические материалы и объявления
+          для жителей района.
+        </p>
+        <div class="article-grid">
+          <article>
+            <h3>Внимание – дети!</h3>
+            <p>
+              Патрулирование маршрутов к школам, беседы с родителями и проверка
+              соблюдения правил перевозки детей.
+            </p>
+          </article>
+          <article>
+            <h3>Осторожно, мошенники!</h3>
+            <p>
+              Никому не сообщайте коды из SMS, пароли, данные банковских карт и
+              учетных записей портала госуслуг.
+            </p>
+          </article>
+          <article>
+            <h3>Приём граждан</h3>
+            <p>
+              Приём проводится по предварительной записи и в порядке живой
+              очереди в установленные часы.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="leaders">
+        <h2>Руководство отдела</h2>
+        <div class="staff-grid">
+          <article>
+            <b>Начальник ОМВД</b><span>полковник полиции</span>
+            <p>Организация деятельности отдела и личный приём граждан.</p>
+          </article>
+          <article>
+            <b>Заместитель начальника</b><span>подполковник полиции</span>
+            <p>Координация подразделений общественной безопасности.</p>
+          </article>
+          <article>
+            <b>Начальник дежурной части</b><span>майор полиции</span>
+            <p>Круглосуточное реагирование на сообщения граждан.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="units">
+        <h2>Подразделения ОМВД</h2>
+        <ul class="two-column-list">
+          <li>Дежурная часть</li>
+          <li>Отдел уголовного розыска</li>
+          <li>Отдел участковых уполномоченных полиции</li>
+          <li>Подразделение по делам несовершеннолетних</li>
+          <li>Группа по вопросам миграции</li>
+          <li>Отделение дознания</li>
+        </ul>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="services">
+        <h2>Государственные услуги</h2>
+        <div class="article-grid service-page">
+          <article>
+            <span class="icon document"></span>
+            <h3>Справка о судимости</h3>
+            <p>
+              Подача заявления, получение результата и консультация по срокам
+              предоставления.
+            </p>
+          </article>
+          <article>
+            <span class="icon pistol"></span>
+            <h3>Разрешения на оружие</h3>
+            <p>Информация о порядке хранения и ношения гражданского оружия.</p>
+          </article>
+          <article>
+            <span class="icon finger"></span>
+            <h3>Дактилоскопия</h3>
+            <p>Добровольная регистрация граждан Российской Федерации.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="schedule">
+        <h2>График приёма граждан</h2>
+        <table class="schedule-table">
+          <tr>
+            <th>День</th>
+            <th>Время</th>
+            <th>Ответственный</th>
+          </tr>
+          <tr>
+            <td>Понедельник – четверг</td>
+            <td>09:00–18:00</td>
+            <td>Руководство отдела</td>
+          </tr>
+          <tr>
+            <td>Пятница</td>
+            <td>09:00–17:00</td>
+            <td>Дежурный специалист</td>
+          </tr>
+          <tr>
+            <td>Перерыв</td>
+            <td>13:00–14:00</td>
+            <td>—</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="contacts">
+        <h2>Контакты</h2>
+        <div class="contact-page">
+          <p>
+            <b>Адрес:</b> 352630, Краснодарский край, г. Белореченск, ул.
+            Ленина, 48
+          </p>
+          <p><b>Телефон:</b> 8 (86155) 3-17-65</p>
+          <p><b>Email:</b> omvd_belorechensk@mail.ru</p>
+        </div>
+      </section>
+
+      <section class="container inner-page tab-panel" data-panel="feedback">
+        <h2>Обратная связь</h2>
+        <form class="feedback-form">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="email" placeholder="Email для ответа" required />
+          <textarea placeholder="Текст обращения" required></textarea>
+          <button class="blue-btn" type="submit">Отправить обращение</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <section>
+          <h2>Контакты</h2>
+          <p>
+            <span class="icon pin"></span>352630, Краснодарский край,<br />г.
+            Белореченск, ул. Ленина, 48
+          </p>
+          <p>
+            <span class="icon phone"></span>8 (86155) 3-17-65<br /><small
+              >Дежурная часть</small
+            >
+          </p>
+          <p><span class="icon mail-small"></span>omvd_belorechensk@mail.ru</p>
+          <p><span class="icon compass"></span>Схема проезда</p>
+        </section>
+        <section>
+          <h2>Полезные ссылки</h2>
+          <a href="#">› МВД России</a>
+          <a href="#">› ГУ МВД России по Краснодарскому краю</a>
+          <a href="#">› Портал государственных услуг</a>
+          <a href="#">› Правовая информация</a>
+          <a href="#">› Противодействие коррупции</a>
+        </section>
+        <section>
+          <h2>Мы в социальных сетях</h2>
+          <div class="socials">
+            <a class="vk" href="#">vk</a><a class="tg" href="#">✈</a
+            ><a class="ok" href="#">ok</a>
+          </div>
+        </section>
+        <section>
+          <h2>Часы работы</h2>
+          <p><b>Дежурная часть:</b> круглосуточно</p>
+          <p>
+            <b>Приём граждан:</b><br />пн-чт: с 09:00 до 18:00<br />пт: с 09:00
+            до 17:00<br />перерыв: с 13:00 до 14:00
+          </p>
+          <p><b>сб-вс:</b> выходной</p>
+        </section>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2024 ОМВД России по Белореченскому району</span
+        ><span>Служим России, служим закону!</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
